@@ -1,0 +1,11 @@
+D:\Dotnet_Project\LuxeDrive\src\LuxeDrive.Core\bin\Debug\net9.0\LuxeDrive.Core.deps.json
+D:\Dotnet_Project\LuxeDrive\src\LuxeDrive.Core\bin\Debug\net9.0\LuxeDrive.Core.dll
+D:\Dotnet_Project\LuxeDrive\src\LuxeDrive.Core\bin\Debug\net9.0\LuxeDrive.Core.pdb
+D:\Dotnet_Project\LuxeDrive\src\LuxeDrive.Core\obj\Debug\net9.0\LuxeDrive.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dotnet_Project\LuxeDrive\src\LuxeDrive.Core\obj\Debug\net9.0\LuxeDrive.Core.AssemblyInfoInputs.cache
+D:\Dotnet_Project\LuxeDrive\src\LuxeDrive.Core\obj\Debug\net9.0\LuxeDrive.Core.AssemblyInfo.cs
+D:\Dotnet_Project\LuxeDrive\src\LuxeDrive.Core\obj\Debug\net9.0\LuxeDrive.Core.csproj.CoreCompileInputs.cache
+D:\Dotnet_Project\LuxeDrive\src\LuxeDrive.Core\obj\Debug\net9.0\LuxeDrive.Core.dll
+D:\Dotnet_Project\LuxeDrive\src\LuxeDrive.Core\obj\Debug\net9.0\refint\LuxeDrive.Core.dll
+D:\Dotnet_Project\LuxeDrive\src\LuxeDrive.Core\obj\Debug\net9.0\LuxeDrive.Core.pdb
+D:\Dotnet_Project\LuxeDrive\src\LuxeDrive.Core\obj\Debug\net9.0\ref\LuxeDrive.Core.dll

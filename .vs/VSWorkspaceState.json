@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\client",
+    "\\client\\.angular",
+    "\\src",
+    "\\src\\LuxeDrive.API",
+    "\\src\\LuxeDrive.Infrastructure"
+  ],
+  "SelectedNode": "\\src\\LuxeDrive.API\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}
